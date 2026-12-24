@@ -16,11 +16,11 @@ const prompt = readline.createInterface({
 
 // Title
 process.stdout.write("\n\n\n");
-await banner("Noise Against Hate", {
+await banner("Find Me Noise", {
   color: ["#B266FF", "#36C1F7"],
   shadow: "single",
   effect: "glint",
-  tagline: "A CLI to find the next band to listen to.",
+  tagline: "Discover a band to listen to from the Noise Against Hate catalog.",
 });
 process.stdout.write("\n");
 
@@ -36,7 +36,7 @@ const tag = String(input ?? "")
   .split(",")
   .map(s => s.trim());
 
-process.stdout.write("Searching...\n\n");
+process.stdout.write(styleText(["gray"], "\nSearching...\n\n"));
 
 try {
   // Query

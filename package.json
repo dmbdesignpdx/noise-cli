@@ -1,5 +1,5 @@
 {
-  "name": "noise-against-hate-cli",
+  "name": "find-me-noise-cli",
   "description": "A personal CLI tool for finding a random band from the Noise Against Hate collection based a given tag or tags.",
   "version": "1.0.2",
   "module": "index.ts",
@@ -9,16 +9,16 @@
     "pull": "drizzle-kit pull"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@types/bun": "^1.4.4",
+    "@biomejs/biome": "2.6.12",
+    "@types/bun": "^1.5.0",
     "drizzle-kit": "^1.0.0-rc.5-ab785fc"
   },
   "peerDependencies": {
-    "typescript": "^7"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "ascii.rest": "^0.4.0",
     "drizzle-orm": "^1.0.0-rc.5-ab785fc",
-    "postgres": "^4.0.0"
+    "postgres": "^4.3.0"
   }
 }
