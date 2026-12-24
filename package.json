@@ -1,7 +1,7 @@
 {
   "name": "find-me-noise-cli",
   "description": "A personal CLI tool for finding a random band from the Noise Against Hate collection based a given tag or tags.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "module": "index.ts",
   "type": "module",
   "private": true,
